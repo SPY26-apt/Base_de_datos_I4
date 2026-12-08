@@ -6,7 +6,6 @@ Sistema de inventario y ventas por sucursal, implementado con Python y MySQL.
 - [Segundo avance: SQL, consultas e informe](Segundo%20avance/README.md)
 - [Aplicación web actualizada e instrucciones](Segundo%20avance/web/README.md)
 
-**Estado:** código preparado para ejecución local. Alojamiento de Python y MySQL en Internet pendiente de configurar. No hay todavía una URL pública de la aplicación.
 
 ## Contenido previo del curso
 
