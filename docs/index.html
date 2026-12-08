@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. 5 · Inventario y ventas</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%232a78d6%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-family=%27Segoe UI,Arial,sans-serif%27 font-size=%2730%27 font-weight=%27800%27 fill=%27white%27 text-anchor=%27middle%27%3EM5%3C/text%3E%3C/svg%3E">
+    <script>
+        // Se aplica el tema antes de pintar para evitar el parpadeo claro -> oscuro
+        try { if (localStorage.getItem('mr5_tema') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+        // Igual con el menú lateral: si se dejó oculto, la página ya abre así (sin animación)
+        try { if (localStorage.getItem('mr5_nav') === 'colapsada') document.documentElement.setAttribute('data-nav', 'colapsada'); } catch (e) {}
+        // Animación de inicio: solo la primera vez que se abre el sistema en esta pestaña (o con ?intro=1).
+        // Se marca como vista aquí mismo, así al cambiar filtros o pestañas ya no se repite.
+        try {
+            if (/[?&]intro=1(&|$)/.test(location.search) || !sessionStorage.getItem('mr5_inicio')) {
+                document.documentElement.setAttribute('data-inicio', '');
+                sessionStorage.setItem('mr5_inicio', 'visto');
+            }
+        } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body><noscript>Activa JavaScript para usar Mr. 5.</noscript><script src="./plantilla.js"></script><script src="./datos.js"></script><script src="./demo.js"></script><script src="./script.js"></script><script src="./guardar.js"></script></body></html>
