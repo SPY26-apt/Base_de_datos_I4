@@ -1,0 +1,580 @@
+[
+  {
+    "consulta": 1,
+    "titulo": "Catálogo con categoría y proveedor",
+    "columnas": [
+      "id_producto",
+      "nombre",
+      "categoria",
+      "proveedor",
+      "precio"
+    ],
+    "filas": [
+      [
+        4,
+        "Balde plástico reforzado 20L",
+        "Artículos plásticos",
+        "Plásticos del Oriente S.A.",
+        "25.00"
+      ],
+      [
+        5,
+        "Caja organizadora transparente 40L",
+        "Artículos plásticos",
+        "Plásticos del Oriente S.A.",
+        "65.00"
+      ],
+      [
+        2,
+        "Cuaderno anillado 100 hojas",
+        "Útiles escolares",
+        "Importadora Escolar Papelbol",
+        "8.00"
+      ],
+      [
+        1,
+        "Escoba plástica modelo A",
+        "Limpieza",
+        "Distribuidora Norte S.R.L.",
+        "15.00"
+      ],
+      [
+        3,
+        "Mochila escolar impermeable azul",
+        "Útiles escolares",
+        "Importadora Escolar Papelbol",
+        "100.00"
+      ],
+      [
+        6,
+        "Termo acero inoxidable 1L",
+        "Novedades y Bazar",
+        "Mayorista Novedades Cruz",
+        "85.00"
+      ]
+    ]
+  },
+  {
+    "consulta": 2,
+    "titulo": "Existencias por sucursal",
+    "columnas": [
+      "sucursal",
+      "codigo_barras",
+      "producto",
+      "categoria",
+      "proveedor",
+      "precio",
+      "stock",
+      "estado_alerta"
+    ],
+    "filas": [
+      [
+        "Sucursal Centro",
+        "7770004004",
+        "Balde plástico reforzado 20L",
+        "Artículos plásticos",
+        "Plásticos del Oriente S.A.",
+        "25.00",
+        15,
+        "STOCK MEDIO"
+      ],
+      [
+        "Sucursal Centro",
+        "7770005005",
+        "Caja organizadora transparente 40L",
+        "Artículos plásticos",
+        "Plásticos del Oriente S.A.",
+        "65.00",
+        8,
+        "STOCK MEDIO"
+      ],
+      [
+        "Sucursal Centro",
+        "7770002002",
+        "Cuaderno anillado 100 hojas",
+        "Útiles escolares",
+        "Importadora Escolar Papelbol",
+        "8.00",
+        45,
+        "ABASTECIDO"
+      ],
+      [
+        "Sucursal Centro",
+        "7770001001",
+        "Escoba plástica modelo A",
+        "Limpieza",
+        "Distribuidora Norte S.R.L.",
+        "15.00",
+        20,
+        "ABASTECIDO"
+      ],
+      [
+        "Sucursal Centro",
+        "7770003003",
+        "Mochila escolar impermeable azul",
+        "Útiles escolares",
+        "Importadora Escolar Papelbol",
+        "100.00",
+        10,
+        "STOCK MEDIO"
+      ],
+      [
+        "Sucursal Centro",
+        "7770006006",
+        "Termo acero inoxidable 1L",
+        "Novedades y Bazar",
+        "Mayorista Novedades Cruz",
+        "85.00",
+        12,
+        "STOCK MEDIO"
+      ],
+      [
+        "Sucursal Mercado",
+        "7770004004",
+        "Balde plástico reforzado 20L",
+        "Artículos plásticos",
+        "Plásticos del Oriente S.A.",
+        "25.00",
+        22,
+        "ABASTECIDO"
+      ],
+      [
+        "Sucursal Mercado",
+        "7770005005",
+        "Caja organizadora transparente 40L",
+        "Artículos plásticos",
+        "Plásticos del Oriente S.A.",
+        "65.00",
+        10,
+        "STOCK MEDIO"
+      ],
+      [
+        "Sucursal Mercado",
+        "7770002002",
+        "Cuaderno anillado 100 hojas",
+        "Útiles escolares",
+        "Importadora Escolar Papelbol",
+        "8.00",
+        35,
+        "ABASTECIDO"
+      ],
+      [
+        "Sucursal Mercado",
+        "7770001001",
+        "Escoba plástica modelo A",
+        "Limpieza",
+        "Distribuidora Norte S.R.L.",
+        "15.00",
+        14,
+        "STOCK MEDIO"
+      ],
+      [
+        "Sucursal Mercado",
+        "7770003003",
+        "Mochila escolar impermeable azul",
+        "Útiles escolares",
+        "Importadora Escolar Papelbol",
+        "100.00",
+        6,
+        "STOCK CRÍTICO"
+      ],
+      [
+        "Sucursal Mercado",
+        "7770006006",
+        "Termo acero inoxidable 1L",
+        "Novedades y Bazar",
+        "Mayorista Novedades Cruz",
+        "85.00",
+        5,
+        "STOCK CRÍTICO"
+      ]
+    ]
+  },
+  {
+    "consulta": 3,
+    "titulo": "Ventas por empleado en los últimos 30 días",
+    "columnas": [
+      "id_empleado",
+      "nombre",
+      "ventas"
+    ],
+    "filas": [
+      [
+        1,
+        "Luis Peñaranda",
+        1
+      ],
+      [
+        2,
+        "Marta Soliz",
+        0
+      ],
+      [
+        3,
+        "Jorge Flores",
+        0
+      ],
+      [
+        4,
+        "Sofía Vargas",
+        0
+      ]
+    ]
+  },
+  {
+    "consulta": 4,
+    "titulo": "Productos con stock crítico",
+    "columnas": [
+      "sucursal",
+      "codigo_barras",
+      "producto",
+      "categoria",
+      "proveedor",
+      "stock"
+    ],
+    "filas": [
+      [
+        "Sucursal Mercado",
+        "7770006006",
+        "Termo acero inoxidable 1L",
+        "Novedades y Bazar",
+        "Mayorista Novedades Cruz",
+        5
+      ],
+      [
+        "Sucursal Mercado",
+        "7770003003",
+        "Mochila escolar impermeable azul",
+        "Útiles escolares",
+        "Importadora Escolar Papelbol",
+        6
+      ]
+    ]
+  },
+  {
+    "consulta": 5,
+    "titulo": "Historial del cliente 1",
+    "columnas": [
+      "id_venta",
+      "fecha_hora",
+      "nombre",
+      "cantidad",
+      "precio_unitario",
+      "subtotal"
+    ],
+    "filas": [
+      [
+        1,
+        "2026-10-20 10:00:00",
+        "Escoba plástica modelo A",
+        2,
+        "15.00",
+        "30.00"
+      ],
+      [
+        1,
+        "2026-10-20 10:00:00",
+        "Cuaderno anillado 100 hojas",
+        3,
+        "8.00",
+        "24.00"
+      ],
+      [
+        3,
+        "2026-10-22 15:45:00",
+        "Escoba plástica modelo A",
+        1,
+        "15.00",
+        "15.00"
+      ],
+      [
+        3,
+        "2026-10-22 15:45:00",
+        "Balde plástico reforzado 20L",
+        2,
+        "25.00",
+        "50.00"
+      ]
+    ]
+  },
+  {
+    "consulta": 6,
+    "titulo": "Importe promedio de venta por sucursal",
+    "columnas": [
+      "sucursal",
+      "promedio_venta"
+    ],
+    "filas": [
+      [
+        "Sucursal Centro",
+        "53.00"
+      ],
+      [
+        "Sucursal Mercado",
+        "115.00"
+      ]
+    ]
+  },
+  {
+    "consulta": 7,
+    "titulo": "Cinco productos más vendidos",
+    "columnas": [
+      "id_producto",
+      "nombre",
+      "unidades"
+    ],
+    "filas": [
+      [
+        2,
+        "Cuaderno anillado 100 hojas",
+        "8"
+      ],
+      [
+        1,
+        "Escoba plástica modelo A",
+        "3"
+      ],
+      [
+        4,
+        "Balde plástico reforzado 20L",
+        "2"
+      ],
+      [
+        5,
+        "Caja organizadora transparente 40L",
+        "2"
+      ],
+      [
+        3,
+        "Mochila escolar impermeable azul",
+        "1"
+      ]
+    ]
+  },
+  {
+    "consulta": 8,
+    "titulo": "Productos sin ventas",
+    "columnas": [
+      "id_producto",
+      "nombre"
+    ],
+    "filas": [
+      [
+        6,
+        "Termo acero inoxidable 1L"
+      ]
+    ]
+  },
+  {
+    "consulta": 9,
+    "titulo": "Ingresos por empleado",
+    "columnas": [
+      "id_empleado",
+      "nombre",
+      "ingresos"
+    ],
+    "filas": [
+      [
+        4,
+        "Sofía Vargas",
+        "130.00"
+      ],
+      [
+        2,
+        "Marta Soliz",
+        "100.00"
+      ],
+      [
+        1,
+        "Luis Peñaranda",
+        "94.00"
+      ],
+      [
+        3,
+        "Jorge Flores",
+        "65.00"
+      ]
+    ]
+  },
+  {
+    "consulta": 10,
+    "titulo": "Clientes con más de una compra",
+    "columnas": [
+      "id_cliente",
+      "nombre",
+      "compras"
+    ],
+    "filas": [
+      [
+        1,
+        "Ana García",
+        2
+      ]
+    ]
+  },
+  {
+    "consulta": 11,
+    "titulo": "Unidades y valor del inventario por sucursal",
+    "columnas": [
+      "id_sucursal",
+      "nombre",
+      "unidades",
+      "valor_a_precio_de_venta"
+    ],
+    "filas": [
+      [
+        1,
+        "Sucursal Centro",
+        "110",
+        "3575.00"
+      ],
+      [
+        2,
+        "Sucursal Mercado",
+        "92",
+        "2715.00"
+      ]
+    ]
+  },
+  {
+    "consulta": 12,
+    "titulo": "Detalle de ventas de hoy",
+    "columnas": [
+      "id_venta",
+      "fecha_hora",
+      "nombre",
+      "cantidad",
+      "precio_unitario"
+    ],
+    "filas": [
+      [
+        5,
+        "2026-12-08 07:03:45",
+        "Cuaderno anillado 100 hojas",
+        5,
+        "8.00"
+      ]
+    ]
+  },
+  {
+    "consulta": 13,
+    "titulo": "Acumulado de compras por cliente y ranking de ventas",
+    "columnas": [
+      "id_venta",
+      "id_cliente",
+      "fecha_hora",
+      "total",
+      "acumulado",
+      "puesto"
+    ],
+    "filas": [
+      [
+        1,
+        1,
+        "2026-10-20 10:00:00",
+        "54.00",
+        "54.00",
+        4
+      ],
+      [
+        3,
+        1,
+        "2026-10-22 15:45:00",
+        "65.00",
+        "119.00",
+        3
+      ],
+      [
+        2,
+        2,
+        "2026-10-20 11:30:00",
+        "100.00",
+        "100.00",
+        2
+      ],
+      [
+        4,
+        3,
+        "2026-10-25 17:10:00",
+        "130.00",
+        "130.00",
+        1
+      ],
+      [
+        5,
+        4,
+        "2026-12-08 07:03:45",
+        "40.00",
+        "40.00",
+        5
+      ]
+    ]
+  },
+  {
+    "consulta": 14,
+    "titulo": "Precio promedio del catálogo por categoría",
+    "columnas": [
+      "id_categoria",
+      "nombre",
+      "productos",
+      "precio_promedio"
+    ],
+    "filas": [
+      [
+        1,
+        "Limpieza",
+        1,
+        "15.00"
+      ],
+      [
+        2,
+        "Útiles escolares",
+        2,
+        "54.00"
+      ],
+      [
+        3,
+        "Artículos plásticos",
+        2,
+        "45.00"
+      ],
+      [
+        4,
+        "Novedades y Bazar",
+        1,
+        "85.00"
+      ]
+    ]
+  },
+  {
+    "consulta": 15,
+    "titulo": "Personal por sucursal y cargo",
+    "columnas": [
+      "sucursal",
+      "cargo",
+      "empleados"
+    ],
+    "filas": [
+      [
+        "Sucursal Centro",
+        "Atención de ventas",
+        1
+      ],
+      [
+        "Sucursal Centro",
+        "Encargado de local",
+        1
+      ],
+      [
+        "Sucursal Mercado",
+        "Atención de ventas",
+        1
+      ],
+      [
+        "Sucursal Mercado",
+        "Encargada de local",
+        1
+      ]
+    ]
+  }
+]
